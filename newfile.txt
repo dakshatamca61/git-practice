@@ -1,0 +1,3 @@
+Feature added git add .
+Feature added git add . git commit
+Feature added
